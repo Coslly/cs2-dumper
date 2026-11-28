@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-24 17:33:37.700932400 UTC
+// 2026-11-28 06:58:24.303386700 UTC
 
 #pragma once
 
@@ -19,11 +19,7 @@ namespace cs2_dumper {
             constexpr std::ptrdiff_t dwGlowManager = 0x255B110;
             constexpr std::ptrdiff_t dwLocalPlayerController = 0x2536300;
             constexpr std::ptrdiff_t dwLocalPlayerPawn = 0x255EAB8;
-            constexpr std::ptrdiff_t dwPlantedC4 = 0x24C4F68;
             constexpr std::ptrdiff_t dwPrediction = 0x255E9C0;
-            constexpr std::ptrdiff_t dwSensitivity = 0x255BBC8;
-            constexpr std::ptrdiff_t dwSensitivity_sensitivity = 0x58;
-            constexpr std::ptrdiff_t dwServerConfirmedReservation = 0x2575748;
             constexpr std::ptrdiff_t dwViewAngles = 0x2574BE8;
             constexpr std::ptrdiff_t dwViewMatrix = 0x25643D0;
             constexpr std::ptrdiff_t dwViewRender = 0x2564D98;
@@ -54,7 +50,6 @@ namespace cs2_dumper {
         // Module: soundsystem.dll
         namespace soundsystem_dll {
             constexpr std::ptrdiff_t dwSoundSystem = 0x532470;
-            constexpr std::ptrdiff_t dwSoundSystem_engineViewData = 0x6C;
         }
     }
 }
